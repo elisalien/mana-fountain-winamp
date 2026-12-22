@@ -52,3 +52,7 @@ This renders the art, cuts the bitmaps, builds the fonts, checks the XML and wri
 ## Credits
 
 Made with [Aseprite](https://www.aseprite.org/) and [Claude Code](https://claude.com/claude-code). The title font is built from the CC0 `pixel5x7` glyphs of the Aseprite AI Artist plugin.
+
+## License
+
+[MIT](LICENSE). The `pixel5x7` glyphs in `tools/pixel5x7.json` are CC0-1.0.
