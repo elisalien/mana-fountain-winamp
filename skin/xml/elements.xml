@@ -1,0 +1,201 @@
+<elements>
+	<bitmap id="mana.blank" file="png/blank.png"/>
+	<bitmap id="mana.blank.small" file="png/blank.png" x="0" y="0" w="15" h="15"/>
+	<!-- Player -->
+	<bitmap id="mana.player.bg" file="png/player-bg.png"/>
+	<!-- Repeat: Winamp adds the state number (off, all, track) to the bitmap id -->
+	<bitmap id="mana.player.repeat" file="png/player-bg.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat0" file="png/player-bg.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat1" file="png/player-on.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat2" file="png/player-repeat-one.png"/>
+	<bitmap id="mana.player.repeat.hover" file="png/player-hover.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.hover0" file="png/player-hover.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.hover1" file="png/player-on.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.hover2" file="png/player-repeat-one.png"/>
+	<bitmap id="mana.player.repeat.down" file="png/player-down.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.down0" file="png/player-down.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.down1" file="png/player-down.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.down2" file="png/player-down.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.on" file="png/player-on.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.on0" file="png/player-on.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.on1" file="png/player-on.png" x="243" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.repeat.on2" file="png/player-repeat-one.png"/>
+	<bitmap id="mana.player.flow" file="png/player-mana.png"/>
+	<bitmap id="mana.player.prev" file="png/player-bg.png" x="20" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.prev.hover" file="png/player-hover.png" x="20" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.prev.down" file="png/player-down.png" x="20" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.play" file="png/player-bg.png" x="38" y="85" w="20" h="19"/>
+	<bitmap id="mana.player.play.hover" file="png/player-hover.png" x="38" y="85" w="20" h="19"/>
+	<bitmap id="mana.player.play.down" file="png/player-down.png" x="38" y="85" w="20" h="19"/>
+	<bitmap id="mana.player.pause" file="png/player-bg.png" x="58" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.pause.hover" file="png/player-hover.png" x="58" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.pause.down" file="png/player-down.png" x="58" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.stop" file="png/player-bg.png" x="77" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.stop.hover" file="png/player-hover.png" x="77" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.stop.down" file="png/player-down.png" x="77" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.next" file="png/player-bg.png" x="96" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.next.hover" file="png/player-hover.png" x="96" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.next.down" file="png/player-down.png" x="96" y="85" w="18" h="19"/>
+	<bitmap id="mana.player.eq" file="png/player-bg.png" x="215" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.eq.hover" file="png/player-hover.png" x="215" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.eq.down" file="png/player-down.png" x="215" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.eq.on" file="png/player-on.png" x="215" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.pl" file="png/player-bg.png" x="229" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.pl.hover" file="png/player-hover.png" x="229" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.pl.down" file="png/player-down.png" x="229" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.pl.on" file="png/player-on.png" x="229" y="87" w="14" h="14"/>
+	<bitmap id="mana.player.min" file="png/player-bg.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.player.min.hover" file="png/player-hover.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.player.min.down" file="png/player-down.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.player.close" file="png/player-bg.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="mana.player.close.hover" file="png/player-hover.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="mana.player.close.down" file="png/player-down.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="mana.player.menu" file="png/player-bg.png" x="4" y="4" w="8" h="8"/>
+	<bitmap id="mana.player.menu.hover" file="png/player-hover.png" x="4" y="4" w="8" h="8"/>
+	<bitmap id="mana.player.menu.down" file="png/player-down.png" x="4" y="4" w="8" h="8"/>
+	<bitmap id="mana.player.star.hover" file="png/player-hover.png" x="222" y="32" w="28" h="28"/>
+	<bitmap id="mana.player.star.down" file="png/player-down.png" x="222" y="32" w="28" h="28"/>
+	<bitmap id="mana.player.star.on" file="png/player-on.png" x="222" y="32" w="28" h="28"/>
+	<bitmap id="mana.player.moon.hover" file="png/player-hover.png" x="130" y="86" w="15" h="15"/>
+	<bitmap id="mana.player.moon.down" file="png/player-down.png" x="130" y="86" w="15" h="15"/>
+	<bitmap id="mana.seek.thumb" file="png/seek-thumb.png"/>
+	<bitmap id="mana.seek.thumb.down" file="png/seek-thumb-down.png"/>
+	<bitmap id="mana.volume.thumb" file="png/volume-thumb.png"/>
+	<bitmap id="mana.volume.thumb.down" file="png/volume-thumb-down.png"/>
+	<bitmap id="mana.eq.thumb" file="png/eq-thumb.png"/>
+	<bitmap id="mana.eq.thumb.down" file="png/eq-thumb-down.png"/>
+	<!-- Equalizer -->
+	<bitmap id="mana.eq.bg" file="png/eq-bg.png"/>
+	<bitmap id="mana.eq.flow" file="png/eq-mana.png"/>
+	<bitmap id="mana.eq.power" file="png/eq-bg.png" x="77" y="18" w="14" h="14"/>
+	<bitmap id="mana.eq.power.hover" file="png/eq-hover.png" x="77" y="18" w="14" h="14"/>
+	<bitmap id="mana.eq.power.down" file="png/eq-down.png" x="77" y="18" w="14" h="14"/>
+	<bitmap id="mana.eq.power.on" file="png/eq-on.png" x="77" y="18" w="14" h="14"/>
+	<bitmap id="mana.eq.presets" file="png/eq-bg.png" x="235" y="17" w="16" h="16"/>
+	<bitmap id="mana.eq.presets.hover" file="png/eq-hover.png" x="235" y="17" w="16" h="16"/>
+	<bitmap id="mana.eq.presets.down" file="png/eq-down.png" x="235" y="17" w="16" h="16"/>
+	<bitmap id="mana.eq.auto" file="png/eq-bg.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.eq.auto.hover" file="png/eq-hover.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.eq.auto.down" file="png/eq-down.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.eq.auto.on" file="png/eq-on.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.eq.close" file="png/eq-bg.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="mana.eq.close.hover" file="png/eq-hover.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="mana.eq.close.down" file="png/eq-down.png" x="252" y="2" w="10" h="10"/>
+	<!-- Playlist: the row between top and bottom is stretched -->
+	<bitmap id="mana.pl.top" file="png/pl-bg.png" x="0" y="0" w="275" h="43"/>
+	<bitmap id="mana.pl.middle" file="png/pl-middle.png"/>
+	<bitmap id="mana.pl.bottom" file="png/pl-bg.png" x="0" y="43" w="275" h="73"/>
+	<bitmap id="mana.pl.flow.top" file="png/pl-top-mana.png"/>
+	<bitmap id="mana.pl.flow.bottom" file="png/pl-bottom-mana.png"/>
+	<bitmap id="mana.pl.add" file="png/pl-bg.png" x="17" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.add.hover" file="png/pl-hover.png" x="17" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.add.down" file="png/pl-down.png" x="17" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.rem" file="png/pl-bg.png" x="43" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.rem.hover" file="png/pl-hover.png" x="43" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.rem.down" file="png/pl-down.png" x="43" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.sel" file="png/pl-bg.png" x="69" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.sel.hover" file="png/pl-hover.png" x="69" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.sel.down" file="png/pl-down.png" x="69" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.list" file="png/pl-bg.png" x="95" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.list.hover" file="png/pl-hover.png" x="95" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.list.down" file="png/pl-down.png" x="95" y="89" w="18" h="15"/>
+	<bitmap id="mana.pl.misc" file="png/pl-bg.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.pl.misc.hover" file="png/pl-hover.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.pl.misc.down" file="png/pl-down.png" x="239" y="2" w="10" h="10"/>
+	<bitmap id="mana.pl.close" file="png/pl-bg.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="mana.pl.close.hover" file="png/pl-hover.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="mana.pl.close.down" file="png/pl-down.png" x="252" y="2" w="10" h="10"/>
+	<bitmap id="wasabi.scrollbar.vertical.background" file="png/scroll-back.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.background.top" file="png/scroll-back.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.background.middle" file="png/scroll-back.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.background.bottom" file="png/scroll-back.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.left" file="png/scroll-up.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.left.hover" file="png/scroll-up-on.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.left.pressed" file="png/scroll-up-on.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.right" file="png/scroll-down.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.right.hover" file="png/scroll-down-on.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.right.pressed" file="png/scroll-down-on.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.button" file="png/scroll-thumb.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.button.hover" file="png/scroll-thumb-down.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.button.pressed" file="png/scroll-thumb-down.png"/>
+	<!-- Fonts -->
+	<bitmap id="wasabi.scrollbar.horizontal.background" file="png/scroll-h-back.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.background.left" file="png/scroll-h-back.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.background.middle" file="png/scroll-h-back.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.background.right" file="png/scroll-h-back.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.left" file="png/scroll-h-up.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.left.hover" file="png/scroll-h-up-on.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.left.pressed" file="png/scroll-h-up-on.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.right" file="png/scroll-h-down.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.right.hover" file="png/scroll-h-down-on.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.right.pressed" file="png/scroll-h-down-on.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.button" file="png/scroll-h-thumb.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.button.hover" file="png/scroll-h-thumb-down.png"/>
+	<bitmap id="wasabi.scrollbar.horizontal.button.pressed" file="png/scroll-h-thumb-down.png"/>
+	<bitmap id="wasabi.scrollbar.vertical.grip" file="png/blank.png" x="0" y="0" w="2" h="2"/>
+	<bitmap id="wasabi.scrollbar.horizontal.grip" file="png/blank.png" x="0" y="0" w="2" h="2"/>
+	<bitmap id="wasabi.button.top.left" file="png/button.png" x="0" y="0" w="3" h="3"/>
+	<bitmap id="wasabi.button.top" file="png/button.png" x="3" y="0" w="6" h="3"/>
+	<bitmap id="wasabi.button.top.right" file="png/button.png" x="9" y="0" w="3" h="3"/>
+	<bitmap id="wasabi.button.left" file="png/button.png" x="0" y="3" w="3" h="6"/>
+	<bitmap id="wasabi.button.center" file="png/button.png" x="3" y="3" w="6" h="6"/>
+	<bitmap id="wasabi.button.middle" file="png/button.png" x="3" y="3" w="6" h="6"/>
+	<bitmap id="wasabi.button.right" file="png/button.png" x="9" y="3" w="3" h="6"/>
+	<bitmap id="wasabi.button.bottom.left" file="png/button.png" x="0" y="9" w="3" h="3"/>
+	<bitmap id="wasabi.button.bottom" file="png/button.png" x="3" y="9" w="6" h="3"/>
+	<bitmap id="wasabi.button.bottom.right" file="png/button.png" x="9" y="9" w="3" h="3"/>
+	<bitmap id="wasabi.button.hover.top.left" file="png/button.png" x="12" y="0" w="3" h="3"/>
+	<bitmap id="wasabi.button.hover.top" file="png/button.png" x="15" y="0" w="6" h="3"/>
+	<bitmap id="wasabi.button.hover.top.right" file="png/button.png" x="21" y="0" w="3" h="3"/>
+	<bitmap id="wasabi.button.hover.left" file="png/button.png" x="12" y="3" w="3" h="6"/>
+	<bitmap id="wasabi.button.hover.center" file="png/button.png" x="15" y="3" w="6" h="6"/>
+	<bitmap id="wasabi.button.hover.middle" file="png/button.png" x="15" y="3" w="6" h="6"/>
+	<bitmap id="wasabi.button.hover.right" file="png/button.png" x="21" y="3" w="3" h="6"/>
+	<bitmap id="wasabi.button.hover.bottom.left" file="png/button.png" x="12" y="9" w="3" h="3"/>
+	<bitmap id="wasabi.button.hover.bottom" file="png/button.png" x="15" y="9" w="6" h="3"/>
+	<bitmap id="wasabi.button.hover.bottom.right" file="png/button.png" x="21" y="9" w="3" h="3"/>
+	<bitmap id="wasabi.button.pressed.top.left" file="png/button.png" x="24" y="0" w="3" h="3"/>
+	<bitmap id="wasabi.button.pressed.top" file="png/button.png" x="27" y="0" w="6" h="3"/>
+	<bitmap id="wasabi.button.pressed.top.right" file="png/button.png" x="33" y="0" w="3" h="3"/>
+	<bitmap id="wasabi.button.pressed.left" file="png/button.png" x="24" y="3" w="3" h="6"/>
+	<bitmap id="wasabi.button.pressed.center" file="png/button.png" x="27" y="3" w="6" h="6"/>
+	<bitmap id="wasabi.button.pressed.middle" file="png/button.png" x="27" y="3" w="6" h="6"/>
+	<bitmap id="wasabi.button.pressed.right" file="png/button.png" x="33" y="3" w="3" h="6"/>
+	<bitmap id="wasabi.button.pressed.bottom.left" file="png/button.png" x="24" y="9" w="3" h="3"/>
+	<bitmap id="wasabi.button.pressed.bottom" file="png/button.png" x="27" y="9" w="6" h="3"/>
+	<bitmap id="wasabi.button.pressed.bottom.right" file="png/button.png" x="33" y="9" w="3" h="3"/>
+	<bitmapfont id="mana.font.time" file="png/font-time.png" charwidth="12" charheight="14" hspacing="0" vspacing="0"/>
+	<bitmapfont id="mana.font.small" file="png/font-small.png" charwidth="6" charheight="8" hspacing="0" vspacing="0"/>
+	<truetypefont id="mana.font.title" file="font/mana-pixel.ttf"/>
+	<!-- Colours -->
+	<color id="wasabi.window.background" value="10,26,33"/>
+	<color id="wasabi.window.text" value="201,214,225"/>
+	<color id="wasabi.window.background.selected" value="43,60,103"/>
+	<color id="wasabi.list.background" value="9,23,32"/>
+	<color id="wasabi.list.text" value="105,151,180"/>
+	<color id="wasabi.list.text.selected" value="229,238,241"/>
+	<color id="wasabi.list.text.selected.background" value="43,60,103"/>
+	<color id="wasabi.list.text.current" value="252,254,253"/>
+	<color id="wasabi.edit.background" value="9,23,32"/>
+	<color id="wasabi.edit.text" value="201,214,225"/>
+	<color id="wasabi.list.text.alternate" value="105,151,180"/>
+	<color id="wasabi.list.background.alternate" value="11,27,37"/>
+	<color id="wasabi.list.text.selected.inactive" value="201,214,225"/>
+	<color id="wasabi.list.text.selected.background.inactive" value="29,40,68"/>
+	<color id="wasabi.list.column.background" value="29,40,68"/>
+	<color id="wasabi.list.column.text" value="201,214,225"/>
+	<color id="wasabi.list.column.frame.top" value="63,84,136"/>
+	<color id="wasabi.list.column.frame.middle" value="29,40,68"/>
+	<color id="wasabi.list.column.frame.bottom" value="9,14,28"/>
+	<color id="wasabi.list.column.empty" value="9,23,32"/>
+	<color id="wasabi.window.background" value="14,20,32"/>
+	<color id="wasabi.window.text" value="201,214,225"/>
+	<color id="wasabi.border.sunken" value="43,60,103"/>
+	<color id="wasabi.scrollbar.foreground" value="63,84,136"/>
+	<color id="wasabi.scrollbar.background" value="9,23,32"/>
+	<color id="wasabi.scrollbar.foreground.inverted" value="105,151,180"/>
+	<color id="wasabi.scrollbar.background.inverted" value="9,23,32"/>
+	<color id="wasabi.button.text" value="201,214,225"/>
+	<color id="wasabi.button.hiliteText" value="229,238,241"/>
+	<color id="wasabi.button.dimmedText" value="90,100,125"/>
+</elements>

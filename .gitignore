@@ -1,0 +1,13 @@
+# third-party reference images and working notes
+refs/
+PROMPT.md
+# rejected or superseded mockups
+art/*-v1-*
+art/*-v2*
+art/*-v3*
+dist/maquette-*
+tools/*_v2.py
+# built skins are attached to the releases
+dist/*.wal
+__pycache__/
+build-tmp/

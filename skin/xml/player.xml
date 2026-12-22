@@ -1,0 +1,35 @@
+<groupdef id="mana.player.group" w="275" h="116">
+		<layer id="player.bg" x="0" y="0" image="mana.player.bg" sysregion="1" move="1"/>
+		<animatedlayer id="player.flow" x="15" y="10" w="245" h="103" image="mana.player.flow" frameheight="103" speed="90" start="0" end="7" autoplay="1" autoreplay="1" ghost="1"/>
+		<!-- Screen -->
+		<vis id="player.vis" x="22" y="38" w="76" h="19" mode="1" bandwidth="wide" fps="30" oscstyle="lines"
+			colorband1="44,101,116" colorband2="58,111,129" colorband3="72,121,143" colorband4="86,131,156" colorband5="99,140,170" colorband6="113,150,183" colorband7="127,160,197" colorband8="141,170,210" colorband9="152,178,214" colorband10="163,187,218" colorband11="174,196,222" colorband12="185,204,226" colorband13="196,212,229" colorband14="207,221,233" colorband15="218,230,237" colorband16="229,238,241"
+			colorbandpeak="201,214,225" colorosc1="201,214,225" colorosc2="141,170,210" colorosc3="105,151,180" colorosc4="67,132,144" colorosc5="44,101,116"/>
+		<text id="player.time" display="time" x="22" y="20" w="78" h="14" font="mana.font.time" align="left" timecolonwidth="12"/>
+		<songticker id="player.title" display="songname" ticker="1" x="172" y="18" w="78" h="14" font="mana.font.title" altfont="Arial" fontsize="13" antialias="0" color="201,214,225" align="left" dblclickaction="trackinfo" rightclickaction="trackmenu" tooltip=""/>
+		<text id="player.bitrate" display="songbitrate" x="105" y="47" w="19" h="8" font="mana.font.small" align="center" tooltip="Bitrate, kbps"/>
+		<text id="player.rate" display="songsamplerate" x="155" y="47" w="12" h="8" font="mana.font.small" align="left" tooltip="Sample rate, kHz"/>
+		<togglebutton id="player.star" x="222" y="32" w="28" h="28" image="mana.blank" hoverImage="mana.player.star.hover" downImage="mana.player.star.down" activeImage="mana.player.star.on" cfgattrib="{45F3F7C1-A6F3-4EE6-A15E-125E92FC3F8D};Shuffle" rectrgn="1" tooltip="Shuffle"/>
+		<!-- Seek and volume -->
+		<slider id="player.seek" action="SEEK" x="15" y="64" w="245" h="11" orientation="horizontal" thumb="mana.seek.thumb" hoverThumb="mana.seek.thumb.down" downThumb="mana.seek.thumb.down" rectrgn="1" tooltip="Seek"/>
+		<slider id="player.volume" action="volume" x="168" y="87" w="44" h="14" orientation="horizontal" thumb="mana.volume.thumb" hoverThumb="mana.volume.thumb.down" downThumb="mana.volume.thumb.down" rectrgn="1" tooltip="Volume"/>
+		<!-- Transport -->
+		<button id="player.prev" x="20" y="85" image="mana.player.prev" hoverImage="mana.player.prev.hover" downImage="mana.player.prev.down" action="PREV" rectrgn="1" tooltip="Previous"/>
+		<button id="player.play" x="38" y="85" image="mana.player.play" hoverImage="mana.player.play.hover" downImage="mana.player.play.down" action="PLAY" rectrgn="1" tooltip="Play"/>
+		<button id="player.pause" x="58" y="85" image="mana.player.pause" hoverImage="mana.player.pause.hover" downImage="mana.player.pause.down" action="PAUSE" rectrgn="1" tooltip="Pause"/>
+		<button id="player.stop" x="77" y="85" image="mana.player.stop" hoverImage="mana.player.stop.hover" downImage="mana.player.stop.down" action="STOP" rectrgn="1" tooltip="Stop"/>
+		<button id="player.next" x="96" y="85" image="mana.player.next" hoverImage="mana.player.next.hover" downImage="mana.player.next.down" action="NEXT" rectrgn="1" tooltip="Next"/>
+		<button id="player.moon" x="130" y="86" w="15" h="15" image="mana.blank.small" hoverImage="mana.player.moon.hover" downImage="mana.player.moon.down" action="EJECT" rectrgn="1" tooltip="Open files"/>
+		<button id="player.eq" x="215" y="87" image="mana.player.eq" hoverImage="mana.player.eq.hover" downImage="mana.player.eq.down" activeImage="mana.player.eq.on" action="TOGGLE" param="eq" rectrgn="1" tooltip="Equalizer"/>
+		<button id="player.pl" x="229" y="87" image="mana.player.pl" hoverImage="mana.player.pl.hover" downImage="mana.player.pl.down" activeImage="mana.player.pl.on" action="TOGGLE" param="guid:pl" rectrgn="1" tooltip="Playlist"/>
+		<nstatesbutton id="player.repeat" x="243" y="87" image="mana.player.repeat" hoverImage="mana.player.repeat.hover" downImage="mana.player.repeat.down" activeImage="mana.player.repeat.on" nstates="3" cfgattrib="{45F3F7C1-A6F3-4EE6-A15E-125E92FC3F8D};Repeat" cfgvals="0;1;-1" rectrgn="1" tooltip="Repeat"/>
+		<!-- Window -->
+		<button id="player.menu" x="4" y="4" image="mana.player.menu" hoverImage="mana.player.menu.hover" downImage="mana.player.menu.down" action="SYSMENU" rectrgn="1" tooltip="Main menu"/>
+		<button id="player.min" x="239" y="2" image="mana.player.min" hoverImage="mana.player.min.hover" downImage="mana.player.min.down" action="MINIMIZE" rectrgn="1" tooltip="Minimize"/>
+		<button id="player.close" x="252" y="2" image="mana.player.close" hoverImage="mana.player.close.hover" downImage="mana.player.close.down" action="CLOSE" rectrgn="1" tooltip="Close"/>
+	</groupdef>
+<container id="main" name="Main Window" default_x="120" default_y="80" default_visible="1">
+	<layout id="normal" minimum_w="275" maximum_w="275" minimum_h="116" maximum_h="116" droptarget="pldr">
+		<group id="mana.player.group" x="0" y="0" w="275" h="116"/>
+	</layout>
+</container>

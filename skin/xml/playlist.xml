@@ -1,0 +1,19 @@
+<container id="PL" name="Playlist Editor" default_x="120" default_y="312" default_visible="1">
+	<layout id="normal" minimum_w="275" maximum_w="275" minimum_h="120" default_w="275" default_h="232" droptarget="pldr">
+		<layer id="pl.top" x="0" y="0" image="mana.pl.top" sysregion="1" move="1"/>
+		<layer id="pl.middle" x="0" y="43" w="275" h="-116" relath="1" image="mana.pl.middle" tile="1" sysregion="1" move="1"/>
+		<layer id="pl.bottom" x="0" y="-73" relaty="1" image="mana.pl.bottom" sysregion="1" move="1"/>
+		<animatedlayer id="pl.flow.top" x="52" y="3" w="171" h="5" image="mana.pl.flow.top" frameheight="5" speed="90" start="0" end="7" autoplay="1" autoreplay="1" ghost="1"/>
+		<animatedlayer id="pl.flow.bottom" x="15" y="-24" w="136" h="8" relaty="1" image="mana.pl.flow.bottom" frameheight="8" speed="90" start="0" end="7" autoplay="1" autoreplay="1" ghost="1"/>
+		<windowholder id="wasabi.list" component="guid:{45F3F7C1-A6F3-4EE6-A15E-125E92FC3F8D}" param="guid:pl" fitparent="1" x="14" y="17" w="-24" h="-50" relatw="1" relath="1" noshowcmdbar="1" autoopen="1" autoclose="1"/>
+		<button id="pl.add" x="17" y="-27" image="mana.pl.add" hoverImage="mana.pl.add.hover" downImage="mana.pl.add.down" action="PE_ADD" relaty="1" rectrgn="1" tooltip="Add"/>
+		<button id="pl.rem" x="43" y="-27" image="mana.pl.rem" hoverImage="mana.pl.rem.hover" downImage="mana.pl.rem.down" action="PE_REM" relaty="1" rectrgn="1" tooltip="Remove"/>
+		<button id="pl.sel" x="69" y="-27" image="mana.pl.sel" hoverImage="mana.pl.sel.hover" downImage="mana.pl.sel.down" action="PE_SEL" relaty="1" rectrgn="1" tooltip="Select"/>
+		<button id="pl.list" x="95" y="-27" image="mana.pl.list" hoverImage="mana.pl.list.hover" downImage="mana.pl.list.down" action="PE_LIST" relaty="1" rectrgn="1" tooltip="Manage playlist"/>
+		<button id="pl.misc" x="239" y="2" image="mana.pl.misc" hoverImage="mana.pl.misc.hover" downImage="mana.pl.misc.down" action="PE_MISC" rectrgn="1" tooltip="Sort and file info"/>
+		<button id="pl.close" x="252" y="2" image="mana.pl.close" hoverImage="mana.pl.close.hover" downImage="mana.pl.close.down" action="CLOSE" rectrgn="1" tooltip="Close"/>
+		<text id="pl.info" display="PE_INFO" x="162" y="-22" w="92" h="8" relaty="1" font="mana.font.small" align="left"/>
+		<layer id="pl.resize.bottom" x="0" y="-5" w="260" h="5" relaty="1" resize="bottom" rectrgn="1"/>
+		<layer id="pl.resize.corner" x="-15" y="-15" w="15" h="15" relatx="1" relaty="1" resize="bottom" rectrgn="1"/>
+	</layout>
+</container>
