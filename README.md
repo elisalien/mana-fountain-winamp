@@ -19,6 +19,10 @@ An animated pixel-art skin for Winamp 5: an enchanted mana fountain set in dense
 
 The 2x and 3x versions multiply every pixel, so they stay sharp.
 
+### On a Mac
+
+Winamp skins do not run on macOS. [Mana Fountain for Mac](https://github.com/elisalien/mana-fountain-mac) is a standalone audio player with the same look: [download the app](https://github.com/elisalien/mana-fountain-mac/releases/latest/download/ManaFountain-Mac.zip) (macOS 11 or later).
+
 ## Controls
 
 - **Moon medallion:** open files
